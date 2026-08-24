@@ -1,0 +1,65 @@
+Country,City,City_ID,Latitude,Longitude,Station,Issue_Date,Forecast_Date,Weather,Min_Temp_C,Max_Temp_C,Min_Temp_F,Max_Temp_F,Weather_Icon,Source_URL,Temperature_Range_C
+Argentina,Buenos Aires,294,-34.58,-58.48,Buenos Aires Observatorio,2026-08-23 17:32:00,2026-08-24,Partly Cloudy,5.0,13,41.0,55,2202,https://worldweather.wmo.int/en/json/294_en.json,8.0
+Argentina,Buenos Aires,294,-34.58,-58.48,Buenos Aires Observatorio,2026-08-23 17:32:00,2026-08-25,Mostly Cloudy,8.0,14,46.0,57,2302,https://worldweather.wmo.int/en/json/294_en.json,6.0
+Argentina,Buenos Aires,294,-34.58,-58.48,Buenos Aires Observatorio,2026-08-23 17:32:00,2026-08-26,Mostly Cloudy,10.0,18,50.0,64,2302,https://worldweather.wmo.int/en/json/294_en.json,8.0
+Argentina,Buenos Aires,294,-34.58,-58.48,Buenos Aires Observatorio,2026-08-23 17:32:00,2026-08-27,Showers,12.0,19,54.0,66,901,https://worldweather.wmo.int/en/json/294_en.json,7.0
+Argentina,Buenos Aires,294,-34.58,-58.48,Buenos Aires Observatorio,2026-08-23 17:32:00,2026-08-28,Partly Cloudy,11.0,18,52.0,64,2202,https://worldweather.wmo.int/en/json/294_en.json,7.0
+Argentina,Buenos Aires,294,-34.58,-58.48,Buenos Aires Observatorio,2026-08-23 17:32:00,2026-08-29,Mostly Cloudy,10.0,18,50.0,64,2302,https://worldweather.wmo.int/en/json/294_en.json,8.0
+Argentina,Buenos Aires,294,-34.58,-58.48,Buenos Aires Observatorio,2026-08-23 17:32:00,2026-08-30,Mostly Cloudy,11.0,18,52.0,64,2302,https://worldweather.wmo.int/en/json/294_en.json,7.0
+United Arab Emirates,Dubai,1190,25.25,55.33,Dubai,2026-08-22 00:00:00,2026-08-24,Partly Cloudy,34.0,45,93.0,113,2202,https://worldweather.wmo.int/en/json/1190_en.json,11.0
+United Arab Emirates,Dubai,1190,25.25,55.33,Dubai,2026-08-22 00:00:00,2026-08-25,Partly Cloudy,33.0,44,91.0,111,2202,https://worldweather.wmo.int/en/json/1190_en.json,11.0
+United Arab Emirates,Dubai,1190,25.25,55.33,Dubai,2026-08-22 00:00:00,2026-08-26,Partly Cloudy,35.0,46,95.0,115,2202,https://worldweather.wmo.int/en/json/1190_en.json,11.0
+United Kingdom of Great Britain and Northern Ireland,London,32,51.504722,-0.131111,London,2026-08-24 00:00:00,2026-08-24,Sunny Intervals,,22,,72,2101,https://worldweather.wmo.int/en/json/32_en.json,
+United Kingdom of Great Britain and Northern Ireland,London,32,51.504722,-0.131111,London,2026-08-24 00:00:00,2026-08-25,Cloudy,17.0,24,63.0,75,2301,https://worldweather.wmo.int/en/json/32_en.json,7.0
+United Kingdom of Great Britain and Northern Ireland,London,32,51.504722,-0.131111,London,2026-08-24 00:00:00,2026-08-26,Cloudy,18.0,25,64.0,77,2301,https://worldweather.wmo.int/en/json/32_en.json,7.0
+United Kingdom of Great Britain and Northern Ireland,London,32,51.504722,-0.131111,London,2026-08-24 00:00:00,2026-08-27,Light Showers,19.0,23,66.0,73,1201,https://worldweather.wmo.int/en/json/32_en.json,4.0
+United Kingdom of Great Britain and Northern Ireland,London,32,51.504722,-0.131111,London,2026-08-24 00:00:00,2026-08-28,Light Showers,16.0,22,61.0,72,1201,https://worldweather.wmo.int/en/json/32_en.json,6.0
+United States of America,"Los Angeles, California",269,33.93,-118.38,Los Angeles,2026-08-23 11:27:00,2026-08-24,Hot,21.0,36,70.0,96,3101,https://worldweather.wmo.int/en/json/269_en.json,15.0
+United States of America,"Los Angeles, California",269,33.93,-118.38,Los Angeles,2026-08-23 11:27:00,2026-08-25,Hot,21.0,37,70.0,98,3101,https://worldweather.wmo.int/en/json/269_en.json,16.0
+United States of America,"Los Angeles, California",269,33.93,-118.38,Los Angeles,2026-08-23 11:27:00,2026-08-26,Hot,23.0,37,73.0,98,3101,https://worldweather.wmo.int/en/json/269_en.json,14.0
+United States of America,"Los Angeles, California",269,33.93,-118.38,Los Angeles,2026-08-23 11:27:00,2026-08-27,Hot,24.0,36,75.0,97,3101,https://worldweather.wmo.int/en/json/269_en.json,12.0
+United States of America,"Los Angeles, California",269,33.93,-118.38,Los Angeles,2026-08-23 11:27:00,2026-08-28,Hot,24.0,36,75.0,96,3101,https://worldweather.wmo.int/en/json/269_en.json,12.0
+United States of America,"Los Angeles, California",269,33.93,-118.38,Los Angeles,2026-08-23 11:27:00,2026-08-29,Sunny,23.0,34,74.0,94,2402,https://worldweather.wmo.int/en/json/269_en.json,11.0
+United States of America,"Los Angeles, California",269,33.93,-118.38,Los Angeles,2026-08-23 11:27:00,2026-08-30,Sunny,22.0,33,72.0,92,2402,https://worldweather.wmo.int/en/json/269_en.json,11.0
+United States of America,"New York City, New York",278,40.65,-73.78,New York City,2026-08-23 14:20:00,2026-08-24,Sunny,19.0,27,67.0,81,2402,https://worldweather.wmo.int/en/json/278_en.json,8.0
+United States of America,"New York City, New York",278,40.65,-73.78,New York City,2026-08-23 14:20:00,2026-08-25,Sunny,19.0,27,66.0,81,2402,https://worldweather.wmo.int/en/json/278_en.json,8.0
+United States of America,"New York City, New York",278,40.65,-73.78,New York City,2026-08-23 14:20:00,2026-08-26,Sunny,19.0,28,67.0,83,2402,https://worldweather.wmo.int/en/json/278_en.json,9.0
+United States of America,"New York City, New York",278,40.65,-73.78,New York City,2026-08-23 14:20:00,2026-08-27,Light Showers,21.0,28,70.0,82,1201,https://worldweather.wmo.int/en/json/278_en.json,7.0
+United States of America,"New York City, New York",278,40.65,-73.78,New York City,2026-08-23 14:20:00,2026-08-28,Light Showers,22.0,29,71.0,84,1201,https://worldweather.wmo.int/en/json/278_en.json,7.0
+United States of America,"New York City, New York",278,40.65,-73.78,New York City,2026-08-23 14:20:00,2026-08-29,Sunny,21.0,28,70.0,83,2402,https://worldweather.wmo.int/en/json/278_en.json,7.0
+United States of America,"New York City, New York",278,40.65,-73.78,New York City,2026-08-23 14:20:00,2026-08-30,Sunny,20.0,27,68.0,81,2402,https://worldweather.wmo.int/en/json/278_en.json,7.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-24,Bright,16.0,29,61.0,84,2401,https://worldweather.wmo.int/en/json/194_en.json,13.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-25,Isolated Showers,18.0,28,64.0,82,1101,https://worldweather.wmo.int/en/json/194_en.json,10.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-26,Thunderstorms,20.0,29,68.0,84,201,https://worldweather.wmo.int/en/json/194_en.json,9.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-27,Thunderstorms,19.0,28,66.0,82,201,https://worldweather.wmo.int/en/json/194_en.json,9.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-28,Scattered Showers,16.0,22,61.0,72,1002,https://worldweather.wmo.int/en/json/194_en.json,6.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-29,Rain,16.0,22,61.0,72,1401,https://worldweather.wmo.int/en/json/194_en.json,6.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-30,Scattered Showers,17.0,24,63.0,75,1002,https://worldweather.wmo.int/en/json/194_en.json,7.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-08-31,Scattered Showers,17.0,23,63.0,73,1002,https://worldweather.wmo.int/en/json/194_en.json,6.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-09-01,Rain,16.0,23,61.0,73,1401,https://worldweather.wmo.int/en/json/194_en.json,7.0
+France,Paris,194,48.821667,2.337778,Paris / Le Bourget,2026-08-24 00:00:00,2026-09-02,Partly Cloudy,15.0,23,59.0,73,2202,https://worldweather.wmo.int/en/json/194_en.json,8.0
+Singapore,Singapore,234,1.366667,103.916667,Singapore / Changi Airport,2026-08-24 06:00:00,2026-08-24,Partly Cloudy,26.0,35,79.0,95,2202,https://worldweather.wmo.int/en/json/234_en.json,9.0
+Singapore,Singapore,234,1.366667,103.916667,Singapore / Changi Airport,2026-08-24 06:00:00,2026-08-25,Thunderstorms,25.0,34,77.0,93,201,https://worldweather.wmo.int/en/json/234_en.json,9.0
+Singapore,Singapore,234,1.366667,103.916667,Singapore / Changi Airport,2026-08-24 06:00:00,2026-08-26,Thunderstorms,25.0,34,77.0,93,201,https://worldweather.wmo.int/en/json/234_en.json,9.0
+Singapore,Singapore,234,1.366667,103.916667,Singapore / Changi Airport,2026-08-24 06:00:00,2026-08-27,Thunderstorms,25.0,34,77.0,93,201,https://worldweather.wmo.int/en/json/234_en.json,9.0
+Singapore,Singapore,234,1.366667,103.916667,Singapore / Changi Airport,2026-08-24 06:00:00,2026-08-28,Thunderstorms,25.0,33,77.0,91,201,https://worldweather.wmo.int/en/json/234_en.json,8.0
+Australia,Sydney,300,-33.86,151.21,SYDNEY (OBSERVATORY HILL),2026-08-24 10:10:47,2026-08-24,Sunny,,22,,72,2402,https://worldweather.wmo.int/en/json/300_en.json,
+Australia,Sydney,300,-33.86,151.21,SYDNEY (OBSERVATORY HILL),2026-08-24 10:10:47,2026-08-25,Rain,14.0,22,57.0,72,1401,https://worldweather.wmo.int/en/json/300_en.json,8.0
+Australia,Sydney,300,-33.86,151.21,SYDNEY (OBSERVATORY HILL),2026-08-24 10:10:47,2026-08-26,Isolated Showers,14.0,20,57.0,68,1101,https://worldweather.wmo.int/en/json/300_en.json,6.0
+Australia,Sydney,300,-33.86,151.21,SYDNEY (OBSERVATORY HILL),2026-08-24 10:10:47,2026-08-27,Partly Cloudy,13.0,19,55.0,66,2202,https://worldweather.wmo.int/en/json/300_en.json,6.0
+Australia,Sydney,300,-33.86,151.21,SYDNEY (OBSERVATORY HILL),2026-08-24 10:10:47,2026-08-28,Partly Cloudy,11.0,21,52.0,70,2202,https://worldweather.wmo.int/en/json/300_en.json,10.0
+Australia,Sydney,300,-33.86,151.21,SYDNEY (OBSERVATORY HILL),2026-08-24 10:10:47,2026-08-29,Partly Cloudy,11.0,20,52.0,68,2202,https://worldweather.wmo.int/en/json/300_en.json,9.0
+Australia,Sydney,300,-33.86,151.21,SYDNEY (OBSERVATORY HILL),2026-08-24 10:10:47,2026-08-30,Partly Cloudy,12.0,20,54.0,68,2202,https://worldweather.wmo.int/en/json/300_en.json,8.0
+Japan,Tokyo,183,35.68,139.77,Tokyo,2026-08-23 11:00:00,2026-08-24,Partly Cloudy,25.0,34,77.0,93,2202,https://worldweather.wmo.int/en/json/183_en.json,9.0
+Japan,Tokyo,183,35.68,139.77,Tokyo,2026-08-23 11:00:00,2026-08-25,Partly Cloudy,26.0,34,79.0,93,2202,https://worldweather.wmo.int/en/json/183_en.json,8.0
+Japan,Tokyo,183,35.68,139.77,Tokyo,2026-08-23 11:00:00,2026-08-26,Mostly Cloudy,25.0,35,77.0,95,2302,https://worldweather.wmo.int/en/json/183_en.json,10.0
+Japan,Tokyo,183,35.68,139.77,Tokyo,2026-08-23 11:00:00,2026-08-27,Light Rain,25.0,33,77.0,91,1502,https://worldweather.wmo.int/en/json/183_en.json,8.0
+Japan,Tokyo,183,35.68,139.77,Tokyo,2026-08-23 11:00:00,2026-08-28,Cloudy,24.0,33,75.0,91,2301,https://worldweather.wmo.int/en/json/183_en.json,9.0
+Japan,Tokyo,183,35.68,139.77,Tokyo,2026-08-23 11:00:00,2026-08-29,Mostly Cloudy,23.0,30,73.0,86,2302,https://worldweather.wmo.int/en/json/183_en.json,7.0
+Japan,Tokyo,183,35.68,139.77,Tokyo,2026-08-23 11:00:00,2026-08-30,Partly Cloudy,23.0,32,73.0,90,2202,https://worldweather.wmo.int/en/json/183_en.json,9.0
+Canada,"Toronto, Ontario",264,43.67,-79.63,Toronto Pearson Int'L. Ont.,2026-08-23 15:30:00,2026-08-24,Light Showers,14.0,20,57.0,68,1201,https://worldweather.wmo.int/en/json/264_en.json,6.0
+Canada,"Toronto, Ontario",264,43.67,-79.63,Toronto Pearson Int'L. Ont.,2026-08-23 15:30:00,2026-08-25,Sunny,15.0,25,59.0,77,2402,https://worldweather.wmo.int/en/json/264_en.json,10.0
+Canada,"Toronto, Ontario",264,43.67,-79.63,Toronto Pearson Int'L. Ont.,2026-08-23 15:30:00,2026-08-26,Sunny,14.0,26,57.0,79,2402,https://worldweather.wmo.int/en/json/264_en.json,12.0
+Canada,"Toronto, Ontario",264,43.67,-79.63,Toronto Pearson Int'L. Ont.,2026-08-23 15:30:00,2026-08-27,Light Showers,18.0,25,64.0,77,1201,https://worldweather.wmo.int/en/json/264_en.json,7.0
+Canada,"Toronto, Ontario",264,43.67,-79.63,Toronto Pearson Int'L. Ont.,2026-08-23 15:30:00,2026-08-28,Isolated Showers,16.0,25,61.0,77,1101,https://worldweather.wmo.int/en/json/264_en.json,9.0
+Canada,"Toronto, Ontario",264,43.67,-79.63,Toronto Pearson Int'L. Ont.,2026-08-23 15:30:00,2026-08-29,Sunny Periods,12.0,22,54.0,72,2201,https://worldweather.wmo.int/en/json/264_en.json,10.0
