@@ -1,0 +1,23 @@
+
+Weather Around The World - Data Cleaning Summary
+
+BEFORE CLEANING
+Rows: 64
+Duplicate rows: 0
+Missing minimum temperatures: 2
+
+AFTER CLEANING
+Rows: 64
+Duplicate rows: 0
+Duplicate City/Date records: 0
+Missing minimum temperatures: 2
+
+Cleaning actions:
+- Removed leading and trailing whitespace from text columns.
+- Converted date columns to datetime.
+- Converted temperature columns to numeric values.
+- Removed duplicate records.
+- Removed records missing essential fields.
+- Preserved missing minimum temperatures instead of inventing values.
+- Added Temperature_Range_C for future analysis.
+- Sorted records by city and forecast date.
