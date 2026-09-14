@@ -29,9 +29,9 @@ The dashboard reads the existing `clean_weather` table from `data/weather.db`. I
 
 The Streamlit dashboard provides three interactive visualizations:
 
-1. **Temperature Forecast by City** — maximum and minimum temperatures over forecast dates.
-2. **Average Maximum Temperature by City** — compares selected cities over the selected date range.
-3. **Weather Conditions** — shows how often each weather condition appears in the filtered forecasts.
+1. **Temperature Forecast by City** â€” maximum and minimum temperatures over forecast dates.
+2. **Average Maximum Temperature by City** â€” compares selected cities over the selected date range.
+3. **Weather Conditions** â€” shows how often each weather condition appears in the filtered forecasts.
 
 The sidebar allows users to choose one or more cities and a forecast date range. All charts and summary metrics respond to those filters. The filtered data can also be expanded and reviewed in a table.
 
@@ -141,19 +141,18 @@ streamlit run streamlit_app.py
 
 Streamlit will open the dashboard in your browser. Use the sidebar to select cities and forecast dates.
 
-## Dashboard Screenshot
+## Live Dashboard
 
-A screenshot of the final deployed dashboard will be added after the Streamlit Community Cloud deployment is verified.
+The app is deployed on Streamlit Community Cloud:
 
-## Deployment
+https://weather-around-the-world-dupmasuvajahhxyncwjygs.streamlit.app/
 
-The final app is intended to be deployed with Streamlit Community Cloud using:
+Deployment settings:
 
 - Repository: `afmobile49/weather-around-the-world`
-- Branch: the branch containing the final dashboard code
+- Branch: `database`
 - Main file path: `streamlit_app.py`
-
-After deployment, the public Streamlit URL will be stored in `service_urls.txt` as required by the course assignment.
+- The public URL is also stored in `service_urls.txt`.
 
 ## Dashboard Screenshot
 
