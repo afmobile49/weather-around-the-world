@@ -2,49 +2,53 @@
 
 This project is my second Code the Dream Python capstone project.
 
-The goal of the project is to collect weather forecast data from cities around the world, clean and prepare the data with pandas, and later store and visualize the data.
+The project collects weather forecast data from cities around the world, cleans and prepares the data with pandas, stores the cleaned data in SQLite, and presents the results in an interactive Streamlit dashboard.
 
 ## Data Source
 
 Weather data is collected from the World Meteorological Organization (WMO) World Weather Information Service (WWIS).
 
 Source:
+
 https://worldweather.wmo.int/
 
 ## Current Progress
 
-This week I completed the web scraping and data cleaning portions of the project.
+The project now includes the complete data pipeline and dashboard stage:
 
-The scraper:
+- Selenium web scraping
+- Raw CSV storage
+- Pandas data cleaning and transformation
+- SQLite database storage
+- Interactive Plotly visualizations
+- Streamlit dashboard with city and forecast-date filters
 
-- Uses Selenium to retrieve live weather data.
-- Collects forecasts for 10 cities around the world.
-- Extracts weather conditions, temperatures, forecast dates, locations, and source URLs.
-- Prevents duplicate City/Date records.
-- Saves the original scraped data to `data/raw_weather.csv`.
+The dashboard reads the existing `clean_weather` table from `data/weather.db`. It does not rerun the live scraper when the dashboard starts.
 
-The cleaning script:
+## Dashboard Features
 
-- Loads the raw weather CSV with pandas.
-- Removes leading and trailing whitespace.
-- Converts date columns to datetime values.
-- Converts temperature fields to numeric values.
-- Checks and removes duplicate records.
-- Checks for missing essential fields.
-- Preserves missing minimum temperatures rather than creating artificial values.
-- Adds a `Temperature_Range_C` column.
-- Sorts the data by city and forecast date.
-- Saves the cleaned data to `data/clean_weather.csv`.
+The Streamlit dashboard provides three interactive visualizations:
+
+1. **Temperature Forecast by City** â€” maximum and minimum temperatures over forecast dates.
+2. **Average Maximum Temperature by City** â€” compares selected cities over the selected date range.
+3. **Weather Conditions** â€” shows how often each weather condition appears in the filtered forecasts.
+
+The sidebar allows users to choose one or more cities and a forecast date range. All charts and summary metrics respond to those filters. The filtered data can also be expanded and reviewed in a table.
 
 ## Dataset
 
-The current dataset contains:
+The committed dataset contains:
 
 - 64 forecast records
 - 10 cities
 - 0 duplicate City/Date records
 - 15 columns in the raw dataset
 - 16 columns in the cleaned dataset
+
+The SQLite database contains:
+
+- 64 rows in `raw_weather`
+- 64 rows in `clean_weather`
 
 The cities currently included are:
 
@@ -59,21 +63,55 @@ The cities currently included are:
 - Toronto
 - Buenos Aires
 
-## Files
+## Project Files
 
 - `scraper.py` - Retrieves live weather data using Selenium.
 - `clean_data.py` - Cleans and transforms the weather data using pandas.
+- `database.py` - Loads the weather CSV files into SQLite tables.
+- `dashboard_data.py` - Loads, filters, and prepares data and Plotly figures for the dashboard.
+- `streamlit_app.py` - Main Streamlit dashboard application.
 - `data/raw_weather.csv` - Original scraped weather data.
 - `data/clean_weather.csv` - Cleaned weather data.
+- `data/weather.db` - SQLite database containing the raw and cleaned tables.
 - `cleaning_summary.txt` - Before and after cleaning summary.
+- `requirements.txt` - Python dependencies needed to reproduce the project.
 
-## How to Run
+## Setup
 
-First, go to the project folder:
+Clone the repository and go to the project directory:
 
 ```bash
+git clone https://github.com/afmobile49/weather-around-the-world.git
 cd weather-around-the-world
 ```
+
+Create and activate a virtual environment, then install the dependencies:
+
+```bash
+python -m venv .venv
+```
+
+Windows Git Bash:
+
+```bash
+source .venv/Scripts/activate
+```
+
+macOS/Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to Run the Data Pipeline
+
+The repository already contains the committed dataset and SQLite database. The following commands are only needed when intentionally rebuilding the data pipeline.
 
 Run the scraper:
 
@@ -81,17 +119,41 @@ Run the scraper:
 python scraper.py
 ```
 
-Then clean the data:
+Clean the data:
 
 ```bash
 python clean_data.py
 ```
 
-## Future Work
+Load the CSV data into SQLite:
 
-Future stages of the capstone will include:
+```bash
+python database.py
+```
 
-- SQLite database storage
-- Querying the weather data
-- Interactive visualizations
-- A Streamlit dashboard
+## How to Run the Dashboard
+
+Start Streamlit from the repository root:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+Streamlit will open the dashboard in your browser. Use the sidebar to select cities and forecast dates.
+
+## Live Dashboard
+
+The app is deployed on Streamlit Community Cloud:
+
+https://weather-around-the-world-dupmasuvajahhxyncwjygs.streamlit.app/
+
+Deployment settings:
+
+- Repository: `afmobile49/weather-around-the-world`
+- Branch: `database`
+- Main file path: `streamlit_app.py`
+- The public URL is also stored in `service_urls.txt`.
+
+## Dashboard Screenshot
+
+![Weather Around The World Streamlit Dashboard](images/dashboard.png)
